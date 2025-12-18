@@ -1,0 +1,26 @@
+body {
+    background: #3c3c3c;
+    color: white;
+    margin: 0; 
+    font-family: Arial;
+    text-align: center;
+}
+
+header {
+    background: #3c3c3c;
+    padding: 14 px;
+    border-bottom: 4px solid red;
+}
+/* Стилі для позиціонування кнопки */
+.back-btn1 {
+    position: absolute; /* Встановлює абсолютне позиціонування */
+    left: 100px;         /* Відступ 10 пікселів від лівого краю */
+    top: 500px;       /* Відступ 20 пікселів від верхнього краю */
+    display: inline-block;
+    margin: 20px;
+    color: white;
+    background: red;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+ }
